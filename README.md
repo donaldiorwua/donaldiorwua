@@ -1,7 +1,7 @@
 <div align=justify>
-# Hi, I'm Terhile Donald Iorwua
+# I'm Terhile Donald Iorwua
 
-**Software & AI Engineering Trainee \| Backend Development \| Computer Science Graduate**
+**Software & AI Engineering Trainee \| Python Full Stack Development \| Computer Science Graduate**
 
 I'm a Computer Science graduate from Nigeria with a professional background in IT support, research and web development. I'm currently developing my software and AI engineering skills through practical projects, with a particular interest in backend systems, data-driven applications and applied AI.
 
